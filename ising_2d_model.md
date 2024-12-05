@@ -61,6 +61,13 @@ L'isobarycentre G des 3 points non alignés (A,B,C) a pour coordonnées barycent
 
 Interprétation des coordonnées barycentriques en termes de rapports d'aires.
 
+https://en.wikipedia.org/wiki/Barycenter_(physics) går till https://sv.wikipedia.org/wiki/Masscentrum
+
+![image](https://github.com/user-attachments/assets/92d26b73-c5e3-44fa-a00a-4bc82f2f00c9)
+
+
+https://en.wikipedia.org/wiki/Barycenter_(astronomy)
+
 ![image](https://github.com/user-attachments/assets/bcab4923-d5d9-42e2-b176-f342eda86762)
 
 <html>
@@ -81,6 +88,12 @@ Part of a series on
 Astrodynamics
 
 [Orbital mechanics](https://en.wikipedia.org/wiki/Orbital_mechanics)
+
+Изменение положения барицентра [Солнечной системы](https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0) относительно Солнца во времени
+
+![image](https://github.com/user-attachments/assets/028790af-d4bc-4fb3-bf2f-dc31a0a7f10d)
+https://ru.wikipedia.org/wiki/Барицентр_(астрономия)
+
 
 
 ლი ბ.
