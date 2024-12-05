@@ -89,6 +89,8 @@ Astrodynamics
 
 [Orbital mechanics](https://en.wikipedia.org/wiki/Orbital_mechanics)
 
+# moving in gen or Solar_system_barycenter
+
 Изменение положения барицентра [Солнечной системы](https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0) относительно Солнца во времени
 
 ![image](https://github.com/user-attachments/assets/028790af-d4bc-4fb3-bf2f-dc31a0a7f10d)
