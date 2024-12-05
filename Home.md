@@ -1,6 +1,9 @@
 [Welcome to the cyk wiki!
 ](https://github.com/barionleg/cyk/wiki/)
 
+A calculator for the [Cocke-Younger-Kasami-Algorithm](https://en.wikipedia.org/wiki/CYK_algorithm) that determines whether a word belongs to a context-free language. 
+
+
 https://barionleg.github.io/cyk/
 
 ![image](https://github.com/user-attachments/assets/1fc336b7-0647-4007-8910-b7e574ae0188)
