@@ -96,6 +96,13 @@ Astrodynamics
 ![image](https://github.com/user-attachments/assets/028790af-d4bc-4fb3-bf2f-dc31a0a7f10d)
 https://ru.wikipedia.org/wiki/Барицентр_(астрономия)
 
+https://sv.wikipedia.org/wiki/Tetraeder
+
+![image](https://github.com/user-attachments/assets/163eedbe-f4f1-406f-bba2-d279fc0ef0e8)
+
+Правильный тетраэдр. Tp — [центр тяжести](https://sv.wikipedia.org/wiki/Tyngdpunkt) тетраэдра .
+
+![image](https://github.com/user-attachments/assets/4d751fb3-1396-4b73-82bb-95a21584b8c7)
 
 
 ლი ბ.
