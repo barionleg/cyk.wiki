@@ -9,6 +9,8 @@ https://barionleg.github.io/cyk/01ndex.html
 
 at left side is a 0 model, at right side model 1 or https://barionleg.github.io/cyk/index.html
 
+commit screenshoot & link
+
 ![image](https://github.com/user-attachments/assets/9bc730f7-85ac-4316-8c4a-e592de866e8f)
 
 https://github.com/barionleg/cyk/commit/c60857e259f00d99dee121d6c722f0d2a74e4bbe#diff-b7b3a9c759f58316f8171d50dfe7a8ed00e3df885804602831e567dde89bb179L64
