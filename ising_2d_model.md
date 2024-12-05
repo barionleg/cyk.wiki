@@ -48,4 +48,39 @@ on obelisk:
 
 https://en.wikipedia.org/wiki/Runic_calendar
 
+
+![image](https://github.com/user-attachments/assets/de960c3f-5fa0-4dee-92e9-9ee58b5aecd6)
+
+https://en.wikipedia.org/wiki/Barycentric_coordinate_system
+
+![image](https://github.com/user-attachments/assets/3e6a4e28-86f4-4331-93ac-18910bff5e87)
+
+L'isobarycentre G des 3 points non alignés (A,B,C) a pour coordonnées barycentriques dans ce repère du plan (1,1,1) ou, en coordonnées normalisées, (1/3, 1/3, 1/3).
+
+![image](https://github.com/user-attachments/assets/02a56e04-6d55-4b5e-bc62-ad6384005307)
+
+Interprétation des coordonnées barycentriques en termes de rapports d'aires.
+
+![image](https://github.com/user-attachments/assets/bcab4923-d5d9-42e2-b176-f342eda86762)
+
+<html>
+<body>
+<!--StartFragment-->
+Part of a series on
+--
+
+ 
+
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+Part of a series on
+Astrodynamics
+
+[Orbital mechanics](https://en.wikipedia.org/wiki/Orbital_mechanics)
+
+
 ლი ბ.
