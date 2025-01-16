@@ -1,7 +1,7 @@
 https://github.com/barionleg/cyk/wiki/cy10k.js
 
 
-I create 01ndex.html & cy10k.js as it was from begining to use calculatins with a same kind digital models, where begining is 🅰  0.
+I create 01ndex.html & cy10k.js as it was from begining to use calculations with a same kind digital models, where begining is 🅰  0.
 
 https://barionleg.github.io/cyk/01ndex.html
 
